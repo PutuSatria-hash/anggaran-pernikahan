@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Aturan cadangan untuk Android 11 ke bawah (fullBackupContent).
+
+  Aplikasi ini hanya menyimpan data di HP. Basis data anggaran_pernikahan.db
+  tidak boleh ikut cadangan, begitu juga berkas pendampingnya.
+-->
+<full-backup-content>
+    <exclude domain="database" path="anggaran_pernikahan.db" />
+    <exclude domain="database" path="anggaran_pernikahan.db-journal" />
+    <exclude domain="database" path="anggaran_pernikahan.db-wal" />
+    <exclude domain="database" path="anggaran_pernikahan.db-shm" />
+    <exclude domain="database" path="." />
+</full-backup-content>
